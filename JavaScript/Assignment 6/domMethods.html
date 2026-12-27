@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="heading">Welcome</h2>
+    <p class="para">Hello students</p>
+    <p class="para">Welcome to javascript</p>
+
+    <h3>Original heading</h3>
+
+    <div id="box">original content</div>
+    <script>
+        //1.getElementById()
+        let a = document.getElementById('heading');
+        a.style.color='blue';
+
+        //2.getElementsByClassName()
+        let b = document.getElementsByClassName('para');
+        b[0].style.color='red';
+        b[1].style.color='red';
+
+        //3. getElementsByTagName()
+        let c=document.getElementsByTagName('h3');
+        c[0].style.color='green';
+
+        //4. innerHTML
+        document.getElementById('box').innerHTML="<b>Hello JS</b>";
+
+        //5. innerText
+        document.getElementById('heading').innerText='DOM Manipulation';
+
+
+    </script>
+</body>
+</html>

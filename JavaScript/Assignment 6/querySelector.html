@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="heading">Hello Students</h2>
+
+    <p class="para">first paragraph</p>
+    <p class="para">second paragraph</p>
+    <p class="para">third paragraph</p>
+
+    <script>
+        //1. querySelector()
+        let a=document.querySelector('#heading');
+        a.style.color='blue';
+
+        //2. querySelectorAll()
+        let b=document.querySelectorAll('.para');
+        b.forEach(function(item){
+            item.style.color='red';
+        })
+    </script>
+</body>
+</html>

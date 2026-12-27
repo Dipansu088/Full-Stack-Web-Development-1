@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let s=prompt('enter a string: ');
+        let rev=""
+        for (let i=s.length-1; i>=0;i--){
+            rev=rev+s[i];
+        }
+        if (s==rev){
+            document.write('palindrome')
+        }
+        else{
+            document.write('not')
+        }
+    </script>
+</body>
+</html>

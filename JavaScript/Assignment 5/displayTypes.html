@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let n=Number(prompt('how many elements u wanna input: '));
+        let arr=[];
+        for (let i=1; i<=n; i++){
+            let value;
+            let element=prompt('Enter type of data (like- int, float, bool, null, str): ');
+            switch (element){
+                case 'int':
+                    value=parseInt(prompt("Enter value: "));
+                    break;
+                case 'float':
+                    value=parseFloat(prompt('Enter value: '));
+                    break;
+                case 'bool':
+                    value=prompt('true or false: ')==='true';
+                    break;
+                case 'null':
+                    value=null;
+                    break;
+                case 'str':
+                    value=prompt("enter value: ");
+                    break;
+                default:
+                    document.write('invalid type');
+                    i--;
+                    continue;
+            }
+            arr.push(value);
+        }
+        arr.forEach(function(value){
+            document.write(value, typeof value)
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Hide Password</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <h2>Login Page</h2>
+    <form >
+        Username:
+        <input type="text" placeholder="Enter username">
+        <br><br>
+
+        Password:
+        <input type="password" id="pass" placeholder="Enter password">
+        <i class="fa fa-eye" id="eye" onclick="showHide()"></i>
+        <br><br>
+
+        <input type="submit" value="Login">
+    </form>
+
+    <script>
+        function showHide(){
+            let p=document.getElementById('pass');
+            let e=document.getElementById('eye');
+
+            if(p.type=='password'){
+                p.type='text';
+                e.className='fa fa-eye-slash';
+            }
+            else{
+                p.type='password';
+                e.className='fa fa-eye';
+            }
+        }
+    </script>
+</body>
+</html>

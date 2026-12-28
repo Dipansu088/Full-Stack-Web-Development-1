@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Preview</title>
+</head>
+<body>
+    <h2>Registration Page</h2>
+    <br><br>
+    <form>
+        Name:
+        <input type="text" placeholder="Enter name">
+
+        File:
+        <input type="file" id="file" accept=".jpg,.jpeg,.png,.doc,.docx,.pdf">
+
+        <br><br>
+
+        <button type="button" onclick="preview()">Preview</button>
+    </form>
+
+    <h3>File Preview</h3>
+    <div id="output"></div>
+    <script>
+        function preview(){
+            let file=document.getElementById('file').files[0];
+            let output=document.getElementById('output');
+
+            if (!file){
+                alert('Please select a file');
+                return;
+            }
+            let url=URL.createObjectURL(file);
+            if (file.type.startsWith('image/')){
+                output.innerHTML="<img src='"+url+"' width='200'>";
+            }
+            else if (file.type=="application/pdf"){
+                output.innerHTML="<iframe src='"+url+"' width='400' height='300'></iframe>";
+            }
+            else{
+                output.innerText="Selected File: "+file.name;
+            }
+        }
+    </script>
+
+</body>
+</html>

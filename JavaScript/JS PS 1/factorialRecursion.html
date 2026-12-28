@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factorial</title>
+</head>
+<body>
+    <p class="para"></p>
+    <script>
+        function fact(n){
+            return n<=1?1:n*fact(n-1);
+        }
+        let n=Number(prompt('Enter number: '));
+        let res=fact(n);
+
+        document.querySelector('.para').innerHTML=
+        "Factorial of "+n+" is "+res;    
+    </script>
+</body>
+</html>

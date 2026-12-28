@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <b>first bold</b>
+    <br><br>
+    <b></b>
+    <br><br>
+    <b>third bold</b>
+    <script>
+        function isPrime(n,i=2){
+            switch (true){
+                case (i>Math.sqrt(n)):
+                    return true;
+                case (n%i==0):
+                    return false;
+                default:
+                    return isPrime(n,i+1);
+            }
+        }
+
+        let primes=[];
+        for (let n=51; n<=120; n++){
+            switch (isPrime(n)){
+                case true:
+                    primes.push(n)
+                    break;
+                case false:
+                    break;
+            }
+        }
+
+        document.getElementsByTagName("b")[1].innerHTML=
+        "Prime Number: "+primes.join(", ");
+    </script>
+</body>
+</html>

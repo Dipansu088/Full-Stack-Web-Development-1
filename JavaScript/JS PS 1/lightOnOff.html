@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #bulb{
+            font-size:120px;
+            filter: grayscale(1) brightness(0.6);
+            cursor: pointer;
+        }
+
+        .on{
+            filter: grayscale(0) brightness(1.2) !important;
+            text-shadow: 0 0 30px yellow;
+        }
+    </style>
+</head>
+<body>
+    <h2>Light Bulb</h2>
+    <div id="bulb" ondblclick="toggleLight()">💡</div>
+    <button id="btn" ondblclick="toggleLight()">On Me</button>
+    <script>
+        let status=false;
+        function toggleLight(){
+            let bulb=document.getElementById("bulb");
+            let btn=document.getElementById("btn");
+
+            status=!status;
+
+            if (status == true){
+                bulb.classList.add("on");
+                btn.innerHTML="Off Me";
+            }
+            else{
+                bulb.classList.remove("on");
+                btn.innerHTML="On Me";
+            }
+        }
+    </script>
+</body>
+</html>
